@@ -1,3 +1,4 @@
+
 ---
 layout: page
 title: Teaching
@@ -104,9 +105,8 @@ My teaching emphasizes practical application, conceptual clarity, and analytical
     <div class="course-name">Advanced Financial Management (EMBA)</div>
     <div class="course-term">Spring 2026</div>
   </div>
-</div>
 
-<div class="course-entry">
+  <div class="course-entry">
     <div class="course-name">Management of Financial Resources (EMBA)</div>
     <div class="course-term">Spring 2027</div>
   </div>
