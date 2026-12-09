@@ -1,10 +1,9 @@
-
 ---
 layout: page
-title: Teaching
-permalink: /teaching/
+title: Research
+permalink: /research/
 nav: true
-nav_order: 3
+nav_order: 4
 ---
 
 <style>
